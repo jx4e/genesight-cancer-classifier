@@ -34,6 +34,7 @@ TCGA Pan-Cancer Atlas RNA-seq (batch-corrected, log₂(x+1)), from the [UCSC Xen
 | 5 | Baselines | decision tree, naive Bayes, KNN |
 | 6 | Linear models | logistic regression (from scratch, gradient descent), softmax, SVM |
 | 7 | High dimensions | L1/L2 regularization, feature selection, cross-validation |
+| 7b | (Optional) Knowledge-driven features | pathway scores (MSigDB Hallmark) and chromosome-arm averages vs. PCA and L1: interpretability vs. accuracy |
 | 8 | Ensembles | random forests, feature importance |
 | 9 | Biology | look up the top genes — are they known cancer genes? |
 | 10 | (Optional) Demo | Streamlit app |
